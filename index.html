@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Fivestar Fitness Prizren - Established 2014. Premium fitness center with 7,800 sq ft training space, 600+ machines. Mon-Fri 06:00-23:00. Transform your body and mind.">
+    <meta name="keywords"
+        content="fitness, gym, premium gym, personal training, workout, fitness classes, Prizren, Kosovo, Fivestar Fitness">
+    <title>Fivestar Fitness Prizren | Premium Training Since 2014</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="language-toggle.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <div class="nav-content flex-between">
+                <div class="logo">
+                    <h2>FIVE<span class="text-gold">STAR</span></h2>
+                    <p style="font-size: 0.7rem; color: var(--color-gold-primary); margin: 0; letter-spacing: 0.15em;">
+                        FITNESS PRIZREN</p>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#classes">Classes</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#trainers" data-lang-key="nav-trainers">Trainers</a></li>
+                    <li><a href="#contact" data-lang-key="nav-contact">Contact</a></li>
+                    <li><button id="langToggle" class="lang-toggle">EN</button></li>
+                </ul>
+                <a href="#pricing" class="btn btn-primary">Join Now</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fadeInUp">
+                    UNLEASH YOUR<br>
+                    <span class="text-gold">FULL POTENTIAL</span>
+                </h1>
+                <p class="hero-subtitle animate-fadeInUp" style="animation-delay: 0.2s;">
+                    Part of Kosovo's premier 7-location fitness chain. Established 2014 with 7,800 sq ft space, 600+
+                    machines, and thousands of satisfied members
+                </p>
+                <div class="hero-buttons animate-fadeInUp" style="animation-delay: 0.4s;">
+                    <a href="#pricing" class="btn btn-primary btn-large">Start Your Journey</a>
+                    <a href="#about" class="btn btn-secondary btn-large">Discover More</a>
+                </div>
+                <div class="hero-stats animate-fadeInUp" style="animation-delay: 0.6s;">
+                    <div class="stat">
+                        <h3 class="text-gold">7</h3>
+                        <p>Locations Across Kosovo</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="text-gold">600+</h3>
+                        <p>Premium Machines</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="text-gold">11</h3>
+                        <p>Years of Excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kosovo's Largest <span class="text-gold">Fitness Chain</span></h2>
+                <p class="section-subtitle">600+ machines - the largest equipment selection in Kosovo. Train at any of
+                    our 7 locations for ultimate flexibility.</p>
+            </div>
+            <div class="features-grid grid grid-3">
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">🏋️</div>
+                    <h3>Free Weights Zone</h3>
+                    <p>Complete selection of barbells, dumbbells, and plates for serious strength training</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">🏃</div>
+                    <h3>Cardio Section</h3>
+                    <p>Top-tier treadmills, bikes, ellipticals, and rowing machines for optimal cardiovascular fitness
+                    </p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">⚙️</div>
+                    <h3>Machine Area</h3>
+                    <p>Cable systems, leg press, smith machines, and 600+ state-of-the-art equipment</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Functional Training Zone</h3>
+                    <p>Dedicated space for dynamic movements, agility work, and functional fitness exercises</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">🔐</div>
+                    <h3>Fingerprint Access Lockers</h3>
+                    <p>Secure personal lockers with advanced fingerprint technology for your peace of mind</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">🚿</div>
+                    <h3>Premium Amenities</h3>
+                    <p>Modern changing rooms, showers, water fountain, and premium sound system</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section id="classes" class="section" style="background: rgba(255, 255, 255, 0.02);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Training <span class="text-gold">Options</span></h2>
+                <p class="section-subtitle">Flexible training programs tailored to bodybuilders, powerlifters, fitness
+                    enthusiasts, students, and working professionals</p>
+            </div>
+            <div class="classes-grid grid grid-2">
+                <div class="class-card glass-card">
+                    <div class="class-image"
+                        style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(0, 0, 0, 0.5)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%231a1a1a%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23d4af37%22 font-size=%2224%22 font-family=%22Arial%22%3EOpen Gym%3C/text%3E%3C/svg%3E'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="class-content">
+                        <div class="class-header">
+                            <h3>Open Gym Access</h3>
+                            <span class="class-level">All Levels</span>
+                        </div>
+                        <p>Full access to all equipment and zones during operating hours. Train at your own pace with
+                            complete freedom.</p>
+                        <div class="class-details">
+                            <span>🏋️ All Equipment</span>
+                            <span>⏰ Flexible Hours</span>
+                            <span>🎯 Your Pace</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="class-card glass-card">
+                    <div class="class-image"
+                        style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(0, 0, 0, 0.5)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%231a1a1a%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23d4af37%22 font-size=%2224%22 font-family=%22Arial%22%3EPersonal%3C/text%3E%3C/svg%3E'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="class-content">
+                        <div class="class-header">
+                            <h3>Personal Training</h3>
+                            <span class="class-level">1-on-1</span>
+                        </div>
+                        <p>Customized one-on-one sessions with expert trainers. Achieve your goals faster with
+                            personalized programs.</p>
+                        <div class="class-details">
+                            <span>👤 Individual Focus</span>
+                            <span>📊 Custom Programs</span>
+                            <span>💪 Expert Guidance</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="class-card glass-card">
+                    <div class="class-image"
+                        style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(0, 0, 0, 0.5)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%231a1a1a%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23d4af37%22 font-size=%2224%22 font-family=%22Arial%22%3EGroup%3C/text%3E%3C/svg%3E'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="class-content">
+                        <div class="class-header">
+                            <h3>Group Classes</h3>
+                            <span class="class-level">Community</span>
+                        </div>
+                        <p>Join energizing group sessions. Check our schedule for times and class types. Great for
+                            motivation!</p>
+                        <div class="class-details">
+                            <span>👥 Team Energy</span>
+                            <span>📅 Check Schedule</span>
+                            <span>🔥 High Motivation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="class-card glass-card">
+                    <div class="class-image"
+                        style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(0, 0, 0, 0.5)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%231a1a1a%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23d4af37%22 font-size=%2224%22 font-family=%22Arial%22%3ENutrition%3C/text%3E%3C/svg%3E'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="class-content">
+                        <div class="class-header">
+                            <h3>Nutrition & Progress Tracking</h3>
+                            <span class="class-level">Complete</span>
+                        </div>
+                        <p>Expert nutrition consultation, online training programs, and detailed progress tracking to
+                            maximize results.</p>
+                        <div class="class-details">
+                            <span>🥗 Nutrition Plans</span>
+                            <span>💻 Online Programs</span>
+                            <span>📈 Track Progress</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Target Audience Callout -->
+            <div
+                style="text-align: center; margin-top: 3rem; padding: 2rem; background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(0, 0, 0, 0.3)); border-radius: 16px; border: 1px solid rgba(212, 175, 55, 0.3);">
+                <h3 style="color: var(--color-gold-primary); margin-bottom: 1.5rem; font-size: 1.75rem;">Perfect For
+                </h3>
+                <div
+                    style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; color: var(--color-text-secondary); font-size: 1.05rem;">
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <span style="color: var(--color-gold-primary); font-size: 1.5rem;">💪</span>
+                        <span>Bodybuilders & Powerlifters</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <span style="color: var(--color-gold-primary); font-size: 1.5rem;">🏃</span>
+                        <span>Fitness Enthusiasts (18-45)</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <span style="color: var(--color-gold-primary); font-size: 1.5rem;">🎓</span>
+                        <span>Students (UBT, AAB)</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <span style="color: var(--color-gold-primary); font-size: 1.5rem;">💼</span>
+                        <span>Working Professionals</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <span style="color: var(--color-gold-primary); font-size: 1.5rem;">🏆</span>
+                        <span>Athletes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Competitive Advantages Section -->
+    <section class="section"
+        style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.05), rgba(0, 0, 0, 0.3)); position: relative; overflow: hidden;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why FiveStar <span class="text-gold">Stands Apart</span></h2>
+                <p class="section-subtitle">Kosovo's most established and largest fitness chain with proven results</p>
+            </div>
+            <div class="features-grid grid grid-3">
+                <div class="glass-card" style="padding: 2rem; text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🏆</div>
+                    <h3 style="color: var(--color-gold-primary); margin-bottom: 0.5rem; font-size: 1.5rem;">600+
+                        Machines</h3>
+                    <p style="color: var(--color-text-secondary);">Largest equipment selection in all of Kosovo - more
+                        variety than any competitor</p>
+                </div>
+                <div class="glass-card" style="padding: 2rem; text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🔐</div>
+                    <h3 style="color: var(--color-gold-primary); margin-bottom: 0.5rem; font-size: 1.5rem;">Modern Tech
+                    </h3>
+                    <p style="color: var(--color-text-secondary);">Advanced fingerprint entry system for security &
+                        convenience - no cards needed</p>
+                </div>
+                <div class="glass-card" style="padding: 2rem; text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">✅</div>
+                    <h3 style="color: var(--color-gold-primary); margin-bottom: 0.5rem; font-size: 1.5rem;">Proven
+                        Results</h3>
+                    <p style="color: var(--color-text-secondary);">11 years of excellence with thousands of successful
+                        member transformations</p>
+                </div>
+                <div class="glass-card" style="padding: 2rem; text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🗺️</div>
+                    <h3 style="color: var(--color-gold-primary); margin-bottom: 0.5rem; font-size: 1.5rem;">7 Locations
+                    </h3>
+                    <p style="color: var(--color-text-secondary);">Train at any FiveStar location across Kosovo -
+                        Prishtina, Peja, Prizren & more</p>
+                </div>
+                <div class="glass-card" style="padding: 2rem; text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">👨‍🏫</div>
+                    <h3 style="color: var(--color-gold-primary); margin-bottom: 0.5rem; font-size: 1.5rem;">Expert Staff
+                    </h3>
+                    <p style="color: var(--color-text-secondary);">Professional certified trainers committed to helping
+                        you achieve your goals</p>
+                </div>
+                <div class="glass-card" style="padding: 2rem; text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📍</div>
+                    <h3 style="color: var(--color-gold-primary); margin-bottom: 0.5rem; font-size: 1.5rem;">Prime
+                        Location</h3>
+                    <p style="color: var(--color-text-secondary);">Conveniently located on N25 highway - easy access
+                        from anywhere in Prizren</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Membership <span class="text-gold">Plans</span></h2>
+                <p class="section-subtitle">Flexible membership options designed for your lifestyle and budget</p>
+                <div class="promo-banner"
+                    style="background: linear-gradient(135deg, #d4af37 0%, #f4d03f 50%, #d4af37 100%); color: #0a0a0a; padding: 1rem 2rem; border-radius: 12px; margin: 2rem auto; max-width: 600px; text-align: center; font-weight: 700; font-size: 1.125rem; box-shadow: 0 4px 24px rgba(212, 175, 55, 0.4);">
+                    🎉 LIMITED TIME: Up to 35% OFF Annual Memberships!
+                </div>
+            </div>
+
+            <div class="pricing-grid grid grid-3">
+                <div class="pricing-card glass-card">
+                    <div class="pricing-header">
+                        <h3>Day Pass</h3>
+                        <div class="price">
+                            <span class="currency">€</span>
+                            <span class="amount">5</span>
+                            <span class="period">/day</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Full Gym Access</li>
+                        <li>✓ All Equipment & Zones</li>
+                        <li>✓ Locker Included</li>
+                        <li>✓ Perfect for Visitors</li>
+                        <li>✓ No Commitment</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Get Day Pass</a>
+                </div>
+
+                <div class="pricing-card glass-card">
+                    <div class="pricing-header">
+                        <h3>Monthly</h3>
+                        <div class="price">
+                            <span class="currency">€</span>
+                            <span class="amount">30</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Unlimited Access</li>
+                        <li>✓ All Equipment & Classes</li>
+                        <li>✓ No Long-term Contract</li>
+                        <li>✓ Cancel Anytime</li>
+                        <li>✓ Monthly Installments Available</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Start Monthly</a>
+                </div>
+
+                <div class="pricing-card glass-card">
+                    <div class="pricing-header">
+                        <h3>3-Month Plan</h3>
+                        <div class="price">
+                            <span class="currency">€</span>
+                            <span class="amount">75</span>
+                            <span class="period">/3 months</span>
+                        </div>
+                        <p
+                            style="color: var(--color-gold-primary); font-size: 0.9rem; margin-top: 0.5rem; font-weight: 600;">
+                            Save €15 vs Monthly</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ All Monthly Features</li>
+                        <li>✓ 2 Personal Training Sessions</li>
+                        <li>✓ Better Value</li>
+                        <li>✓ Upfront Payment Discount</li>
+                        <li>✓ Commitment Bonus</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Get 3-Month</a>
+                </div>
+            </div>
+
+            <!-- Annual Plans Row -->
+            <div class="pricing-grid grid grid-2"
+                style="margin-top: 2rem; max-width: 900px; margin-left: auto; margin-right: auto;">
+                <div class="pricing-card pricing-card-featured glass-card">
+                    <div class="featured-badge">SAVE 34%</div>
+                    <div class="pricing-header">
+                        <h3>DAYCLUB Annual</h3>
+                        <div class="price">
+                            <span class="currency">€</span>
+                            <span class="amount">79</span>
+                            <span class="period">/year</span>
+                        </div>
+                        <p
+                            style="color: var(--color-text-muted); font-size: 0.85rem; margin-top: 0.5rem; text-decoration: line-through;">
+                            Was €120</p>
+                        <p style="color: var(--color-gold-primary); font-size: 0.9rem; font-weight: 600;">Save €41 Per
+                            Year!</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Access: 10:00-16:00 Daily</li>
+                        <li>✓ Perfect for Day Trainers</li>
+                        <li>✓ All Equipment Access</li>
+                        <li>✓ Best Value for Daytime</li>
+                        <li>✓ Huge Savings</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get DAYCLUB</a>
+                </div>
+
+                <div class="pricing-card pricing-card-featured glass-card">
+                    <div class="featured-badge">SAVE 23%</div>
+                    <div class="pricing-header">
+                        <h3>UNICLUB Annual</h3>
+                        <div class="price">
+                            <span class="currency">€</span>
+                            <span class="amount">115</span>
+                            <span class="period">/year</span>
+                        </div>
+                        <p
+                            style="color: var(--color-text-muted); font-size: 0.85rem; margin-top: 0.5rem; text-decoration: line-through;">
+                            Was €150</p>
+                        <p style="color: var(--color-gold-primary); font-size: 0.9rem; font-weight: 600;">Save €35 Per
+                            Year!</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Any-Time Access</li>
+                        <li>✓ Unlimited Hours</li>
+                        <li>✓ All Equipment & Classes</li>
+                        <li>✓ Ultimate Flexibility</li>
+                        <li>✓ Best Overall Value</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get UNICLUB</a>
+                </div>
+            </div>
+
+            <!-- Additional Info -->
+            <div
+                style="text-align: center; margin-top: 3rem; padding: 2rem; background: rgba(255, 255, 255, 0.03); border-radius: 16px; border: 1px solid rgba(212, 175, 55, 0.2);">
+                <h3 style="color: var(--color-gold-primary); margin-bottom: 1rem;">Payment Flexibility</h3>
+                <div
+                    style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; color: var(--color-text-secondary);">
+                    <div>✓ Full Payment Discount</div>
+                    <div>✓ Monthly Installments</div>
+                    <div>✓ Card & Cash Accepted</div>
+                    <div>✓ Student Discounts Available</div>
+                </div>
+                <p style="margin-top: 1.5rem; color: var(--color-gold-primary); font-size: 0.95rem;">
+                    📞 Call <a href="tel:+38345555888" style="color: var(--color-gold-primary); font-weight: 600;">+383
+                        45 555 888</a> for student discount details
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Meet Your <span class="text-gold">Trainers</span></h2>
+                <p class="section-subtitle">World-class professionals dedicated to your success</p>
+            </div>
+            <div class="trainers-grid grid grid-4">
+                <div class="trainer-card glass-card">
+                    <div class="trainer-image"
+                        style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.3), rgba(0, 0, 0, 0.6)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect fill=%22%231a1a1a%22 width=%22300%22 height=%22300%22/><circle cx=%22150%22 cy=%22150%22 r=%2260%22 fill=%22%23d4af37%22 opacity=%220.3%22/></svg>'); background-size: cover; background-position: center;">
+                    </div>
+                    <h3>Alex Johnson</h3>
+                    <p class="trainer-specialty">Strength & Conditioning</p>
+                    <p class="trainer-cert">ISSA Certified</p>
+                </div>
+                <div class="trainer-card glass-card">
+                    <div class="trainer-image"
+                        style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.3), rgba(0, 0, 0, 0.6)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect fill=%22%231a1a1a%22 width=%22300%22 height=%22300%22/><circle cx=%22150%22 cy=%22150%22 r=%2260%22 fill=%22%23d4af37%22 opacity=%220.3%22/></svg>'); background-size: cover; background-position: center;">
+                    </div>
+                    <h3>Maria Santos</h3>
+                    <p class="trainer-specialty">Yoga & Wellness</p>
+                    <p class="trainer-cert">RYT 500</p>
+                </div>
+                <div class="trainer-card glass-card">
+                    <div class="trainer-image"
+                        style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.3), rgba(0, 0, 0, 0.6)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect fill=%22%231a1a1a%22 width=%22300%22 height=%22300%22/><circle cx=%22150%22 cy=%22150%22 r=%2260%22 fill=%22%23d4af37%22 opacity=%220.3%22/></svg>'); background-size: cover; background-position: center;">
+                    </div>
+                    <h3>David Chen</h3>
+                    <p class="trainer-specialty">HIIT & Boxing</p>
+                    <p class="trainer-cert">ACE Certified</p>
+                </div>
+                <div class="trainer-card glass-card">
+                    <div class="trainer-image"
+                        style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.3), rgba(0, 0, 0, 0.6)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect fill=%22%231a1a1a%22 width=%22300%22 height=%22300%22/><circle cx=%22150%22 cy=%22150%22 r=%2260%22 fill=%22%23d4af37%22 opacity=%220.3%22/></svg>'); background-size: cover; background-position: center;">
+                    </div>
+                    <h3>Sarah Williams</h3>
+                    <p class="trainer-specialty">Nutrition & Wellness</p>
+                    <p class="trainer-cert">NASM Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Success <span class="text-gold">Stories</span></h2>
+                <p class="section-subtitle">Real transformations from real people</p>
+            </div>
+            <div class="testimonials-grid grid grid-3">
+                <div class="testimonial-card glass-card">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"FiveStar transformed my life! Lost 20kg in 4 months with their
+                        personalized training and nutrition plans. The trainers are incredible!"</p>
+                    <div class="testimonial-author">
+                        <h4>John Doe</h4>
+                        <p>Elite Member</p>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Best gym in Prizren! The facilities are state-of-the-art and the
+                        community is so supportive. I've never felt stronger!"</p>
+                    <div class="testimonial-author">
+                        <h4>Emma Smith</h4>
+                        <p>Premium Member</p>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The yoga classes here are amazing. Maria is an exceptional instructor
+                        who helped me find balance in both body and mind."</p>
+                    <div class="testimonial-author">
+                        <h4>Lisa Anderson</h4>
+                        <p>Elite Member</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Start Your <span class="text-gold">Journey</span></h2>
+                <p class="section-subtitle">Visit us today for a free consultation and tour</p>
+            </div>
+            <div class="contact-content grid grid-2">
+                <div class="contact-info">
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Nacionalni put N25, Prizren, Kosovo</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+383 45 555 888</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@fivestarfitness.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon">🕐</div>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Fri: 06:00-23:00<br>Sat: 08:00-22:00<br>Sun: 08:00-21:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper glass-card">
+                    <form class="contact-form" id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="tel" placeholder="Your Phone">
+                        <select required>
+                            <option value="">Select Membership</option>
+                            <option value="starter">Starter - €29/month</option>
+                            <option value="elite">Elite - €59/month</option>
+                            <option value="premium">Premium - €99/month</option>
+                        </select>
+                        <textarea placeholder="Your Message" rows="4"></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content grid grid-4">
+                <div class="footer-section">
+                    <h3>FIVE<span class="text-gold">STAR</span> FITNESS</h3>
+                    <p>Established 2014. Transform your body and elevate your life at Prizren's premier fitness
+                        destination.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#classes">Classes</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#trainers">Trainers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/fivestarprizren" target="_blank" rel="noopener"
+                            class="social-link">Facebook</a>
+                        <a href="https://www.instagram.com/fivestarfitnessprizren" target="_blank" rel="noopener"
+                            class="social-link">Instagram</a>
+                        <a href="https://www.tiktok.com/@fivestarfitnessprizren" target="_blank" rel="noopener"
+                            class="social-link">TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2014-2024 Fivestar Fitness Prizren. All rights reserved. | Fingerprint Entry | Card Payments
+                    Accepted</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/38345555888" target="_blank" rel="noopener" class="whatsapp-float"
+        aria-label="Contact us on WhatsApp">
+        💬
+    </a>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
